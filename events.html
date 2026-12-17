@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A look at Asaiah Smith's learning milestones, web design experience, and future goals.">
+  <title>Asaiah Smith | Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="events-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+  <!-- Bootstrap 5.3.3 responsive navbar; collapse button exposes the menu on small screens. -->
+  <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Main navigation">
+    <div class="container wrap">
+      <a class="navbar-brand brand" href="index.html"><span class="brand-mark">AS</span><span>Asaiah Smith</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#primaryNav" aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="primaryNav"><ul class="navbar-nav ms-auto nav-links"><li class="nav-item"><a class="nav-link "  href="index.html">Home</a></li><li class="nav-item"><a class="nav-link "  href="hobbies.html">Hobbies</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="events.html">Events</a></li><li class="nav-item"><a class="nav-link "  href="photos.html">Photos</a></li><li class="nav-item"><a class="nav-link "  href="goals.html">Goals</a></li><li class="nav-item"><a class="nav-link "  href="resources.html">Resources</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+    </div>
+  </nav>
+</header>
+  <main id="main" class="wrap">
+    <section class="toolkit-panel" aria-labelledby="toolkit-title" data-aos="fade-up">
+      <div class="toolkit-copy"><p class="section-kicker">TRY THE INTERACTION</p><h2 id="toolkit-title">Quick interaction lab</h2>
+        <p id="quick-tip">Quick tip: use the navigation menu to explore all six sections of my website.</p>
+        <p id="interaction-status" class="interaction-status" role="status" aria-live="polite">The quick tip is visible.</p>
+      </div>
+      <div class="toolkit-actions"><button class="btn btn-outline-primary" id="tip-toggle" type="button" aria-controls="quick-tip" aria-expanded="true">Hide quick tip</button>
+        <button class="btn btn-primary" id="highlight-toggle" type="button" aria-pressed="false">Highlight key information</button></div>
+    </section>
+    <section class="page-hero"><p class="eyebrow"><span class="eyebrow-line"></span> LOOKING BACK &amp; AHEAD</p><h1>Milestones that <span>move me forward.</span></h1><p class="hero-lede">Every experience can teach me something and help shape what comes next.</p></section>
+    <section class="timeline-section"><div class="section-heading"><div><p class="section-kicker">MY TIMELINE</p><h2>Learning as I go</h2></div><p class="section-aside">A few steps in my journey</p></div>
+      <ol class="timeline"><li><div class="timeline-year">2024</div><div class="timeline-card"><span class="timeline-dot"></span><h3>Focused on academic goals</h3><p>Started putting more attention toward school and building habits that support long-term success.</p></div></li><li><div class="timeline-year">2025</div><div class="timeline-card"><span class="timeline-dot"></span><h3>Explored web design</h3><p>Learned how HTML and CSS work together to turn ideas and information into webpages.</p></div></li><li><div class="timeline-year">2026</div><div class="timeline-card"><span class="timeline-dot"></span><h3>Built this personal website</h3><p>Used a multi-page project to practice structure, styling, navigation, and interactive features.</p></div></li><li><div class="timeline-year">NEXT</div><div class="timeline-card timeline-future"><span class="timeline-dot"></span><h3>Keep growing in IT</h3><p>Continue developing technical skills and work toward my goal of graduating with a 4.0 GPA.</p></div></li></ol>
+    </section>
+    
+    <section class="section-block" data-aos="fade-up" aria-labelledby="milestone-detail-title">
+      <div class="section-heading"><div><p class="section-kicker">A LITTLE MORE DETAIL</p><h2 id="milestone-detail-title">Learning through each milestone</h2></div>
+        <button class="btn btn-primary" type="button" data-bs-toggle="modal" data-bs-target="#milestoneModal">View my approach</button></div>
+      <!-- Bootstrap modal component; close button has an accessible name and focus is managed by Bootstrap. -->
+      <div class="modal fade" id="milestoneModal" tabindex="-1" aria-labelledby="milestoneModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+        <div class="modal-header"><h3 class="modal-title fs-5" id="milestoneModalTitle">My approach to growth</h3><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body">I try to stay curious, learn from challenges, and use new skills in ways that can help other people.</div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+      </div></div></div>
+    </section>
+
+    <section class="contact-section"><div class="contact-copy"><p class="section-kicker">STANDARD HTML FORM</p><h2>Leave a message</h2><p>This form uses native HTML controls and submits its named values to a public test responder. Do not enter private or sensitive information.</p><div class="contact-decoration" aria-hidden="true">✳</div></div><div class="form-card"><!-- Standard HTML POST form. Required name and message fields use native required/maxlength validation. The public test endpoint displays submitted values and is for classroom testing only; do not submit sensitive data. -->
+<form action="https://www.w3schools.com/action_page.php" method="post" id="standard-message-form"><div class="form-row"><label for="visitor-name">Your name *</label><input id="visitor-name" name="visitor_name" autocomplete="name" required maxlength="60" placeholder="Enter your name"></div><div class="form-row"><label for="visitor-email">Your email *</label><input id="visitor-email" name="visitor_email" type="email" autocomplete="email" required maxlength="120" placeholder="you@example.com"></div><div class="form-row"><label for="visitor-message">Your message *</label><textarea id="visitor-message" name="visitor_message" rows="4" required maxlength="500" placeholder="Write a short message..."></textarea></div><button class="button button-primary" type="submit">Submit test message <span aria-hidden="true">→</span></button><p class="form-help">Required fields are checked by the browser. The test responder is not a private messaging service.</p></form></div></section>
+    <section class="annotation"><p class="section-kicker">PROJECT REFLECTION</p><h2>Curiosity, Connections &amp; Creative Value</h2><p><strong>Curiosity:</strong> The timeline encourages visitors to think about how experiences can lead to new skills and goals. <strong>Connections:</strong> It links academic effort, web design, and future IT learning into one story. <strong>Creative Value:</strong> The vertical timeline creates a different presentation style from the cards and feature list on the other pages. The standard HTML form demonstrates required fields, email-format validation, named controls, and a POST request to a test responder. I hope to use technology responsibly and develop skills that can serve others. <strong>Christian worldview:</strong> Setting goals and building useful skills can be ways to practice stewardship and serve my community.</p></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">AS</span><span>Asaiah Smith</span></a><p>Curious today. Building for tomorrow.</p><small>© 2026 Asaiah Smith · Personal website</small></div></footer>
+  <!-- jQuery 3.7.1 (OpenJS Foundation; MIT license): DOM interactions in app.js. -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- Bootstrap 5.3.3 bundle (MIT license): responsive navigation and UI components. -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS 2.3.4 (MIT license): subtle scroll reveals; disabled for reduced-motion users. -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
