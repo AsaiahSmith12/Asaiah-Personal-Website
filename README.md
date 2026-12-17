@@ -1,2 +1,2 @@
 # Asaiah-Personal-Website
-website for CST-120
+Website deployment verification for CST-120 Milestone 7
